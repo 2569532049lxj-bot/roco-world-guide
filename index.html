@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>小洛克开荒清单 - 洛克王国世界新手前48小时攻略</title>
+    <meta
+      name="description"
+      content="小洛克开荒清单整理《洛克王国：世界》新手前48小时路线，覆盖主宠选择、前期必抓精灵、升级路线、捕捉技巧、地图工具和每日清单。"
+    />
+    <meta name="keywords" content="洛克王国世界攻略, 洛克王国世界新手, 洛克王国世界开荒, 洛克王国世界精灵, 洛克王国世界地图" />
+    <meta property="og:title" content="小洛克开荒清单" />
+    <meta property="og:description" content="《洛克王国：世界》新手前48小时路线和每日清单。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./assets/roco-hero.png" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="canonical" href="https://2569532049lxj-bot.github.io/roco-world-guide/" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "小洛克开荒清单",
+        "url": "https://2569532049lxj-bot.github.io/roco-world-guide/",
+        "description": "《洛克王国：世界》新手前48小时开荒攻略和检查清单。"
+      }
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="小洛克开荒清单首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" role="img"><path d="M5 10.5a3 3 0 1 1 2.7-4.3A3.6 3.6 0 0 1 12 3.5a3.6 3.6 0 0 1 4.3 2.7A3 3 0 1 1 19 10.5v.2c1.8 1 3 2.9 3 5.1 0 3.2-2.7 5.7-6 5.7H8c-3.3 0-6-2.5-6-5.7 0-2.2 1.2-4.1 3-5.1v-.2Z" /></svg>
+        </span>
+        <span>
+          <strong>小洛克开荒清单</strong>
+          <small>洛克王国：世界 新手指南</small>
+        </span>
+      </a>
+      <nav class="top-nav" aria-label="主导航">
+        <a href="#route">开荒路线</a>
+        <a href="#checklist">每日清单</a>
+        <a href="#guides">攻略页</a>
+        <a href="#sources">资料来源</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img class="hero-bg" src="./assets/roco-hero.png" alt="" aria-hidden="true" />
+        <div class="hero-copy">
+          <h1>小洛克开荒清单</h1>
+          <p class="lead">给刚进《洛克王国：世界》的玩家一条前 48 小时路线：先做什么、抓什么、怎么升级、每天别漏什么。</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#route">看48小时路线</a>
+            <a class="button secondary" href="./guides/starter-pet.html">先选主宠</a>
+          </div>
+          <ul class="hero-facts" aria-label="站点特点">
+            <li>资料更新：2026-06-22</li>
+            <li>轻量清单</li>
+            <li>不搬运官方素材</li>
+          </ul>
+        </div>
+
+        <aside class="progress-panel" id="checklist" aria-label="今日清单进度">
+          <div class="panel-head">
+            <h2>今日清单进度</h2>
+            <output id="progress-output" for="task-1 task-2 task-3 task-4 task-5 task-6">0 / 6</output>
+          </div>
+          <label><input id="task-1" type="checkbox" data-check-item /> 完成主线推进 30 分钟</label>
+          <label><input id="task-2" type="checkbox" data-check-item /> 整理当前队伍属性缺口</label>
+          <label><input id="task-3" type="checkbox" data-check-item /> 捕捉 1 只补位精灵</label>
+          <label><input id="task-4" type="checkbox" data-check-item /> 打开地图工具核对区域</label>
+          <label><input id="task-5" type="checkbox" data-check-item /> 清掉每日资源任务</label>
+          <label><input id="task-6" type="checkbox" data-check-item /> 记录今天卡点</label>
+          <button class="button full" type="button" data-reset-checklist>重置今日清单</button>
+        </aside>
+      </section>
+
+      <section class="section route-section" id="route">
+        <div class="section-heading">
+          <h2>新手前 48 小时路线</h2>
+          <p>首版按“少走弯路”设计，不追求极限速通。版本变化时，优先以官方公告和游戏内说明为准。</p>
+        </div>
+        <ol class="route-line">
+          <li>
+            <span>0-2小时</span>
+            <strong>完成引导，别急着乱养</strong>
+            <p>先理解战斗、捕捉、地图、任务入口。资源先留给主力队伍，不要平均撒给每一只精灵。</p>
+          </li>
+          <li>
+            <span>2-12小时</span>
+            <strong>推进主线，补齐属性</strong>
+            <p>主线卡住时先看属性克制和等级差，不要只换强度榜答案。队伍至少准备输出、承伤、补盲三类位置。</p>
+          </li>
+          <li>
+            <span>12-24小时</span>
+            <strong>集中升级，稳定捕捉</strong>
+            <p>把资源集中给最常上场的 3-4 只精灵。遇到喜欢的精灵先记录位置，再按捕捉道具和血量控制去抓。</p>
+          </li>
+          <li>
+            <span>24-48小时</span>
+            <strong>清每日，查地图，做长期队伍</strong>
+            <p>形成固定每日检查：主线、活动、资源、副本、地图探索。开始按 PVE 或 PVP 目标调整培养方向。</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section selector-section" aria-label="路线偏好选择">
+        <div class="selector-copy">
+          <h2>你现在更像哪类玩家？</h2>
+          <p>先选一个偏好，下面会给出第一轮行动建议。这个功能只在浏览器本地运行，不上传数据。</p>
+        </div>
+        <div class="selector-controls" role="group" aria-label="玩家偏好">
+          <button class="segment is-active" type="button" data-route-type="pve">主线 PVE</button>
+          <button class="segment" type="button" data-route-type="pvp">后续 PVP</button>
+          <button class="segment" type="button" data-route-type="collect">收集探索</button>
+        </div>
+        <article class="recommendation" id="route-result" aria-live="polite"></article>
+      </section>
+
+      <section class="section" id="guides">
+        <div class="section-heading">
+          <h2>首版攻略页</h2>
+          <p>先覆盖新手最容易搜索的 7 个问题。后续根据 Search Console 真实查询词扩展。</p>
+        </div>
+        <div class="guide-grid">
+          <a class="guide-card" href="./guides/starter-pet.html">
+            <span class="card-icon green" aria-hidden="true">01</span>
+            <h3>开局主宠怎么选</h3>
+            <p>按主线轻松、操作简单、后续培养目标来选，不只看单点强度。</p>
+          </a>
+          <a class="guide-card" href="./guides/must-catch-pets.html">
+            <span class="card-icon blue" aria-hidden="true">02</span>
+            <h3>前期必抓精灵清单</h3>
+            <p>先抓补位类型：输出、控场、属性补盲、跑图探索。</p>
+          </a>
+          <a class="guide-card" href="./guides/leveling-route.html">
+            <span class="card-icon amber" aria-hidden="true">03</span>
+            <h3>1-30级升级路线</h3>
+            <p>把体力和材料花在主队上，减少前期资源浪费。</p>
+          </a>
+          <a class="guide-card" href="./guides/catching-tips.html">
+            <span class="card-icon green" aria-hidden="true">04</span>
+            <h3>精灵球和捕捉技巧</h3>
+            <p>用血量控制、状态限制和捕捉道具提高成功率。</p>
+          </a>
+          <a class="guide-card" href="./guides/map-tools.html">
+            <span class="card-icon blue" aria-hidden="true">05</span>
+            <h3>地图/跑图工具导航</h3>
+            <p>把官方和社区地图工具作为入口，不重复造完整地图。</p>
+          </a>
+          <a class="guide-card" href="./guides/daily-checklist.html">
+            <span class="card-icon amber" aria-hidden="true">06</span>
+            <h3>每日资源检查清单</h3>
+            <p>每天 10 分钟检查主线、活动、资源、地图探索和队伍培养。</p>
+          </a>
+          <a class="guide-card" href="./guides/faq.html">
+            <span class="card-icon gray" aria-hidden="true">07</span>
+            <h3>常见卡点 FAQ</h3>
+            <p>主线打不过、资源不够、队伍太乱时先从这里排查。</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="section sources" id="sources">
+        <div>
+          <h2>资料来源与更新边界</h2>
+          <p>本站是玩家向的开荒整理，不是官方站。涉及精灵数值、活动时间、地图点位时，以官方公告、游戏内说明和权威社区实时资料为准。</p>
+        </div>
+        <ul class="source-list">
+          <li><a href="https://rocom.qq.com/" target="_blank" rel="noreferrer">《洛克王国：世界》官方网站</a></li>
+          <li><a href="https://www.taptap.cn/app/188212" target="_blank" rel="noreferrer">TapTap 游戏页</a></li>
+          <li><a href="https://wiki.biligame.com/rocom/%E7%B2%BE%E7%81%B5%E5%9B%BE%E9%89%B4" target="_blank" rel="noreferrer">B站 Wiki 精灵图鉴</a></li>
+          <li><a href="https://map.17173.com/rocom/maps/shijie" target="_blank" rel="noreferrer">17173 洛克王国：世界地图</a></li>
+          <li><a href="https://www.4399.com/pcgame/topic/52527999.html" target="_blank" rel="noreferrer">4399 新手攻略专题</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>小洛克开荒清单 - 非官方新手攻略站</p>
+      <p>不保存用户数据，不提供代练、交易、充值或账号服务。</p>
+    </footer>
+
+    <script src="./site.js" type="module"></script>
+  </body>
+</html>
